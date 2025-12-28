@@ -1,0 +1,13 @@
+#EXTM3U
+
+#EXTINF:-1, Pluto TV Noticias
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d8a1cba6a6c1e0009d19b1f/master.m3u8
+
+#EXTINF:-1, Pluto TV Deportes
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5d486b4c8e43440009f5e9d4/master.m3u8
+
+#EXTINF:-1, Test Stream HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1, Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
